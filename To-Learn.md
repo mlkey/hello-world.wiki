@@ -1,3 +1,14 @@
-- [Jekyll-Bootstrap](http://jekyllbootstrap.com/)
-
+- [ ] HTML
+- [ ] CSS
+- [ ] Javascript 
+- [ ] Bootstrap 
+- [ ] Jekyll 
+  - [Jekyll-Bootstrap](http://jekyllbootstrap.com/)
   - [Jekyll QuickStart](http://jekyllbootstrap.com/usage/jekyll-quick-start.html)
+- [ ] ECharts 
+- [ ] D3.js 
+- [ ] Python
+- [ ] BlockChain
+- [ ] ML 
+- [ ] DL 
+- [ ] IoT
