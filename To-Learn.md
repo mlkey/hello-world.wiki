@@ -7,8 +7,11 @@
   - [Jekyll QuickStart](http://jekyllbootstrap.com/usage/jekyll-quick-start.html)
 - [ ] ECharts 
 - [ ] D3.js 
+- [ ] Git
 - [ ] Python
 - [ ] BlockChain
-- [ ] ML 
+- [ ] ML
+  - 《统计学习方法》李航
+  - 《机器学习》周志华（西瓜书）[参考](https://blog.csdn.net/icefire_tyh/article/category/6337425) 
 - [ ] DL 
 - [ ] IoT
