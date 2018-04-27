@@ -17,6 +17,7 @@
 - [ ] Machine Learning
   - 《统计学习方法》李航
   - 《机器学习》周志华（西瓜书）[参考](https://blog.csdn.net/icefire_tyh/article/category/6337425) 
+  - https://www.52ml.net/15833.html
 - [ ] Deep Learning 
 - [ ] BlockChain
 - [ ] IoT
