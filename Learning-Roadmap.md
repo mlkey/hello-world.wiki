@@ -1,0 +1,22 @@
+- [ ] GitHub
+  - Git
+  - GitHub Pages
+- [ ] Jekyll 
+  - [Jekyll-Bootstrap](http://jekyllbootstrap.com/)
+  - [Jekyll QuickStart](http://jekyllbootstrap.com/usage/jekyll-quick-start.html)
+- [ ] HTML
+- [ ] CSS
+  - SASS
+    - [SASS用法指南](http://www.ruanyifeng.com/blog/2012/06/sass.html)
+- [ ] Javascript 
+- [ ] Bootstrap 
+- [ ] ECharts 
+- [ ] D3.js 
+- [ ] 小程序
+- [ ] Python
+- [ ] Machine Learning
+  - 《统计学习方法》李航
+  - 《机器学习》周志华（西瓜书）[参考](https://blog.csdn.net/icefire_tyh/article/category/6337425) 
+- [ ] Deep Learning 
+- [ ] BlockChain
+- [ ] IoT
