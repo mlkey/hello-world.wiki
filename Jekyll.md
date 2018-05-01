@@ -2,7 +2,9 @@
 
 - Comment
   - isso
-
+  - [Comm(ent|it)](https://commentit.io/)：用 GitHub 原汤化原食儿
+  - gitment
+  - [disqus-php-api](https://github.com/fooleap/disqus-php-api)：转发 Disqus API 请求
 
 ## Theme
 
