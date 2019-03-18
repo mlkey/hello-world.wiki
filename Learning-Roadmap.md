@@ -9,11 +9,13 @@
   - SASS
     - [SASS用法指南](http://www.ruanyifeng.com/blog/2012/06/sass.html)
 - [ ] Javascript 
+  - [Eloquent JavaScript](https://eloquentjavascript.net/index.html)
 - [ ] Bootstrap 
 - [ ] ECharts 
 - [ ] D3.js 
 - [ ] 小程序
 - [ ] Python
+  - [自学是门手艺](https://github.com/selfteaching/the-craft-of-selfteaching)
 - [ ] Machine Learning
   - 《统计学习方法》李航
   - 《机器学习》周志华（西瓜书）[参考](https://blog.csdn.net/icefire_tyh/article/category/6337425) 
