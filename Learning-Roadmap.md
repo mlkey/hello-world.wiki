@@ -1,6 +1,7 @@
 - [ ] GitHub
   - Git
   - [Pro Git](https://git-scm.com/book/zh/v2)
+  - [图解 Git](http://marklodato.github.io/visual-git-guide/index-zh-cn.html)
   - [Think Like (a) Git](http://think-like-a-git.net)
   - GitHub Pages
 - [ ] Jekyll 
