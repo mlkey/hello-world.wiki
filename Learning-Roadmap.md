@@ -1,5 +1,6 @@
 - [ ] GitHub
   - Git
+  - [Pro Git](https://git-scm.com/book/zh/v2)
   - GitHub Pages
 - [ ] Jekyll 
   - [Jekyll-Bootstrap](http://jekyllbootstrap.com/)
